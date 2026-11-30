@@ -14,12 +14,13 @@ logging.basicConfig(
     filename='kabnit.log'
 )
 logger = logging.getLogger(__name__)
-os.environ["QT_QPA_PLATFORMTHEME"] = "kde"  # Plan to change this to a sys call to identify user session and set theme for them.
+# os.environ["QT_QPA_PLATFORMTHEME"] = "kde"  # Manual specification for platform
 
 app = QApplication(sys.argv)
 
 icon_path = os.path.join
-#Style
+
+# Style
 btn_color = app.palette().color(QPalette.ColorRole.Button)
 
 hover_color = btn_color.darker(100)

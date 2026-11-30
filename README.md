@@ -23,7 +23,7 @@ If you have a postgresql server running this application you will just follow no
 
 We specify how to host a local postgresql server and use it [here](https://github.com/eecardona/Kabnit/wiki/How-to-install-a-PostgreSQL-server-on-your-pc).
 
-### Installing
+### Installing on Linux
 
 Install [uv](https://docs.astral.sh/uv/) if needed. Then, from the project directly, run:
 
