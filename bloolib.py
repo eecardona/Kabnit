@@ -3,8 +3,6 @@ from dotenv import load_dotenv, set_key
 from pathlib import Path
 import psycopg
 
-from operator import truediv
-from gui import warning_postgres
 import logging
 import config
 import re
